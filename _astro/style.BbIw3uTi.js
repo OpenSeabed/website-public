@@ -1,0 +1,1 @@
+import{t as _}from"./disclose-version.R4zd21nA.js";import{S as r,h as a,I as l,J as o,K as p,L as n}from"./template.DvhoLHDm.js";function g(s,t,u,i){var f=s[r];if(a||f!==t||l){var e=_(t);(!a||e!==o(s,"style"))&&(e==null?p(s,"style"):n(s,e)),s[r]=t}return i}export{g as s};
