@@ -1,0 +1,1 @@
+import{t as _}from"./disclose-version.BzoPg0Za.js";import{S as r,h as a,O as l,P as o,Q as p,R as n}from"./template.qKSD_iTz.js";function g(s,t,u,i){var f=s[r];if(a||f!==t||l){var e=_(t);(!a||e!==o(s,"style"))&&(e==null?p(s,"style"):n(s,e)),s[r]=t}return i}export{g as s};
